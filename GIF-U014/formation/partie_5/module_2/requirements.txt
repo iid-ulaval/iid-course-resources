@@ -1,6 +1,6 @@
-imbalanced-learn==0.14.2
-matplotlib==3.10.0
-numpy==2.1.3
-pandas==2.2.3
-scikit-learn==1.6.1
-seaborn==0.13.2
+imbalanced-learn
+matplotlib
+numpy
+pandas
+scikit-learn
+seaborn
