@@ -1,4 +1,4 @@
-poutyne==1.19.0
-scikit-learn==1.6.1
-torch==2.11.0
-torchtext==0.6.0
+poutyne
+scikit-learn
+torch
+torchtext
