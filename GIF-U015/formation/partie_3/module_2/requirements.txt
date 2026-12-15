@@ -1,7 +1,7 @@
-IPython==7.34.0
-matplotlib==3.10.0
-pandas==2.2.3
-poutyne==1.19.0
-scikit-learn==1.6.1
-tensorboard==2.20.0
-torch==2.11.0
+IPython
+matplotlib
+pandas
+poutyne
+scikit-learn
+tensorboard
+torch
